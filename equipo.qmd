@@ -186,7 +186,7 @@ Ingeniera de Software de Investigación (RSE) en TU Delft, con casi 10 años de 
 🇪🇸 España
 :::
 
-Ingeniera en el Neuroinformatics Unit, un grupo de ingenieros de software de investigación (RSE) basado en el Sainsbury Wellcome Centre (Londres). Se especializa en proyectos de visión por ordenador. Co-organiza las Charlas RSE, un seminario híbrido mensual sobre RSE en español.
+Ingeniera en el Neuroinformatics Unit, un grupo de ingenieros de software de investigación (RSE) basado en el Sainsbury Wellcome Centre (Londres). Se especializa en proyectos de visión por ordenador. Co-organiza las Charlas RSE, un seminario híbrido mensual sobre RSE en español.
 
 ::: social-links
 [{{< fa solid globe >}}](https://sfmig.github.io/) [{{< fa brands linkedin >}}](https://www.linkedin.com/in/sofiaminano/)[{{< fa brands github>}}](https://github.com/sfmig)
@@ -236,16 +236,18 @@ Ingeniera en el Neuroinformatics Unit, un grupo de ingenieros de software de inv
 :::::
 
 ::::: team-member
-![](images/placeholder-cc.jpg){.team-photo}
+![](images/sara-acevedo.jpeg){.team-photo}
 
 [Sara Acevedo]{.team-name}
 
 ::: team-country
-
+🇨🇱 Chile
 :::
 
-::: social-links
+Soy Profesora Asistente en la Pontificia Universidad Católica de Chile e investigadora del Centro de Desarrollo Urbano Sustentable, CEDEUS. Mi investigación se centra en la ciencia del suelo, la física de suelos y el análisis de datos de suelos, en particular en ambientes urbanos.
 
+::: social-links
+[{{< fa solid globe >}}](https://saryace.github.io) [{{< fa brands linkedin >}}](https://www.linkedin.com/in/sara-acevedo-a5a869295/)[{{< fa brands github>}}](https://github.com/Saryace)
 :::
 :::::
 
